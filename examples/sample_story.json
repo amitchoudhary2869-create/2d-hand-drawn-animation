@@ -1,0 +1,41 @@
+{
+  "project": {
+    "title": "The Magical Forest",
+    "language": "Hindi",
+    "style": "2D Hand-Drawn Cartoon",
+    "aspect_ratio": "16:9",
+    "resolution": "1920x1080",
+    "fps": 24
+  },
+  "characters": [
+    {
+      "id": "rahul",
+      "name": "Rahul",
+      "age": 10,
+      "appearance": "A cute Indian boy with black hair, big brown eyes, yellow shirt and blue shorts",
+      "personality": "Curious, brave and kind"
+    }
+  ],
+  "scenes": [
+    {
+      "scene_number": 1,
+      "title": "The Magical Forest",
+      "duration": 8,
+      "background": "A beautiful green forest with tall trees, flowers and sunlight",
+      "action": "Rahul enters the forest and looks around with excitement",
+      "dialogue": "वाह! कितना सुंदर जंगल है!",
+      "camera": "Slow Dolly In",
+      "image_prompt": "Hand-drawn 2D cartoon illustration of a cute Indian boy in a magical green forest, beautiful storybook style, clean outlines, vibrant colors"
+    },
+    {
+      "scene_number": 2,
+      "title": "The Little Fairy",
+      "duration": 8,
+      "background": "A magical forest clearing with glowing flowers",
+      "action": "A tiny fairy appears in front of Rahul",
+      "dialogue": "नमस्ते राहुल! मेरा नाम रूहानी है।",
+      "camera": "Medium Shot",
+      "image_prompt": "Hand-drawn 2D cartoon illustration of a cute little fairy with sparkling wings meeting a young Indian boy in a magical forest"
+    }
+  ]
+}
