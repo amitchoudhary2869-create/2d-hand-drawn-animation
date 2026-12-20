@@ -1,0 +1,50 @@
+{
+  "characters": [
+    {
+      "id": "character_01",
+      "name": "Rahul",
+      "age": "12",
+      "gender": "Male",
+      "height": "Medium",
+      "body_type": "Slim",
+      "skin_tone": "Natural cartoon skin tone",
+      "face": {
+        "shape": "Round",
+        "eyes": "Large expressive black eyes",
+        "eyebrows": "Medium",
+        "nose": "Small",
+        "mouth": "Expressive"
+      },
+      "hair": {
+        "style": "Short",
+        "colour": "Black"
+      },
+      "clothing": {
+        "top": "Yellow shirt",
+        "bottom": "Blue trousers",
+        "shoes": "Brown shoes"
+      },
+      "expressions": [
+        "Happy",
+        "Sad",
+        "Angry",
+        "Surprised",
+        "Crying",
+        "Laughing"
+      ],
+      "reference_views": [
+        "Front",
+        "Side",
+        "Back",
+        "Three Quarter"
+      ],
+      "consistency_rules": [
+        "Keep the same face",
+        "Keep the same hairstyle",
+        "Keep the same clothing",
+        "Keep the same body proportions",
+        "Keep the same colour palette"
+      ]
+    }
+  ]
+}
