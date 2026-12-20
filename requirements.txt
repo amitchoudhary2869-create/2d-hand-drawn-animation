@@ -1,7 +1,7 @@
-Pillow
-numpy
-opencv-python
-moviepy
-imageio
-imageio-ffmpeg
-pydub
+Pillow>=10.0.0
+numpy>=1.26.0
+opencv-python>=4.9.0
+moviepy>=2.0.0
+imageio>=2.34.0
+imageio-ffmpeg>=0.4.9
+pydub>=0.25.1
