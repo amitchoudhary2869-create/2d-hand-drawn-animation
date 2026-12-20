@@ -1,0 +1,44 @@
+{
+  "project": {
+    "title": "My 2D Cartoon Story",
+    "animation_style": "2D Hand-Drawn Cartoon",
+    "fps": 24,
+    "aspect_ratio": "16:9",
+    "resolution": "1920x1080"
+  },
+  "characters": [
+    {
+      "id": "character_01",
+      "name": "Rahul",
+      "age": "12",
+      "appearance": "Young cartoon boy",
+      "face": "Round face, expressive eyes",
+      "hair": "Short black hair",
+      "clothing": "Yellow shirt and blue trousers",
+      "body_type": "Slim"
+    }
+  ],
+  "scenes": [
+    {
+      "title": "Morning in the Village",
+      "description": "A beautiful village in the morning.",
+      "characters": [
+        "character_01"
+      ],
+      "background": "Village morning background",
+      "narration": "एक सुंदर गाँव में एक लड़का रहता था।",
+      "shots": [
+        {
+          "shot_type": "Wide Shot",
+          "duration": 5,
+          "action": "The boy walks along the village road.",
+          "expression": "Happy",
+          "camera_angle": "Eye Level",
+          "camera_movement": "Slow Tracking",
+          "image_prompt": "Hand-drawn 2D cartoon village scene.",
+          "animation_prompt": "Boy walks naturally with moving arms and legs."
+        }
+      ]
+    }
+  ]
+}
