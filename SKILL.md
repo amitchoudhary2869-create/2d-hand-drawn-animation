@@ -126,3 +126,29 @@ If the user requests YouTube Shorts, use:
 - Aspect ratio: 9:16
 
 Always verify that the rendered video contains visible artwork before declaring the project complete.
+## Reference Files Instructions
+
+Before starting any animation project, read:
+
+1. `references/master_workflow.md` - Complete animation workflow.
+2. `references/animation_style.md` - Visual animation style.
+3. `references/character_design.md` - Character design and consistency.
+4. `references/scene_creation.md` - Scene and storyboard planning.
+5. `references/animation_prompts.md` - Image and animation prompts.
+6. `references/background_design.md` - Background creation.
+7. `references/frame_animation.md` - Frame animation principles.
+8. `references/video_rendering.md` - Video rendering process.
+9. `references/voiceover_lipsync.md` - Hindi voiceover and lip-sync.
+10. `references/image_generation.md` - Image generation and asset validation.
+
+### Important Rules
+
+- Follow the master workflow for every project.
+- Maintain consistent character appearance in all scenes.
+- Generate and verify actual images before rendering.
+- Never create a blank video when image assets are missing.
+- Check that all assets exist before rendering.
+- Support both 16:9 landscape and 9:16 portrait videos.
+- Use Hindi narration when the story is in Hindi.
+- Check the final video before delivering it.
+-
