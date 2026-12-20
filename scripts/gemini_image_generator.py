@@ -56,7 +56,7 @@ Do not include subtitles, text or watermarks.
             input=full_prompt,
             response_format={
                 "type": "image",
-                "mime_type": "image/png",
+                "mime_type": "image/jpeg",
                 "aspect_ratio": "16:9",
                 "image_size": "1K"
             }
@@ -76,7 +76,7 @@ Do not include subtitles, text or watermarks.
                 f"Empty image data for Scene {number}"
             )
 
-        image_path = output_dir / f"scene_{number:03d}.png"
+        image_path = output_dir / f"scene_{number:03d}.jpg"
         image_path.write_bytes(image_data)
 
         print(f"Saved: {image_path}")
