@@ -1,0 +1,7 @@
+Pillow
+numpy
+opencv-python
+moviepy
+imageio
+imageio-ffmpeg
+pydub
