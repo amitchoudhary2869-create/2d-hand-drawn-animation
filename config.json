@@ -1,0 +1,17 @@
+{
+  "animation_style": "2D Hand-Drawn Cartoon",
+  "resolution": {
+    "landscape": "1920x1080",
+    "portrait": "1080x1920"
+  },
+  "fps": 24,
+  "video_format": "mp4",
+  "video_codec": "libx264",
+  "audio_codec": "aac",
+  "default_aspect_ratio": "16:9",
+  "quality": "high",
+  "character_consistency": true,
+  "background_required": true,
+  "frame_by_frame_animation": true,
+  "lip_sync": true
+}
